@@ -8,7 +8,7 @@ public class MainMenuController : MonoBehaviour
 
     public void StartGame()
     {
-        SceneManager.LoadScene("Museum");
+        SceneManager.LoadScene("LoadingScreen");
     }
 
     public void OpenControls()

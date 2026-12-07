@@ -9,6 +9,9 @@ EditorBuildSettings:
     path: Assets/Scenes/MainMenu.unity
     guid: 17cc5c6e72bf9da4883348e34c525395
   - enabled: 1
+    path: Assets/Scenes/LoadingScreen.unity
+    guid: 7659183c41c93cb4283d8c1de0c54b22
+  - enabled: 1
     path: Assets/Scenes/Museum.unity
     guid: 99c9720ab356a0642a771bea13969a05
   m_configObjects:
