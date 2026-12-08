@@ -698,9 +698,85 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4329504092673081402, guid: 2012b9105fe2117408307f28f97bf073, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 0.8
+      objectReference: {fileID: 0}
+    - target: {fileID: 4329504092673081402, guid: 2012b9105fe2117408307f28f97bf073, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 0.8
+      objectReference: {fileID: 0}
+    - target: {fileID: 4896618105251316881, guid: 2012b9105fe2117408307f28f97bf073, type: 3}
+      propertyPath: m_fontSize
+      value: 30
+      objectReference: {fileID: 0}
+    - target: {fileID: 4896618105251316881, guid: 2012b9105fe2117408307f28f97bf073, type: 3}
+      propertyPath: m_fontStyle
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4896618105251316881, guid: 2012b9105fe2117408307f28f97bf073, type: 3}
+      propertyPath: m_fontSizeBase
+      value: 30
+      objectReference: {fileID: 0}
+    - target: {fileID: 6094456426749628369, guid: 2012b9105fe2117408307f28f97bf073, type: 3}
+      propertyPath: m_EffectDistance.x
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 6094456426749628369, guid: 2012b9105fe2117408307f28f97bf073, type: 3}
+      propertyPath: m_EffectDistance.y
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 6500731626932148049, guid: 2012b9105fe2117408307f28f97bf073, type: 3}
+      propertyPath: m_fontSize
+      value: 35
+      objectReference: {fileID: 0}
+    - target: {fileID: 6500731626932148049, guid: 2012b9105fe2117408307f28f97bf073, type: 3}
+      propertyPath: m_fontSizeBase
+      value: 35
+      objectReference: {fileID: 0}
+    - target: {fileID: 6858875198604981731, guid: 2012b9105fe2117408307f28f97bf073, type: 3}
+      propertyPath: m_SizeDelta.x
+      value: 550
+      objectReference: {fileID: 0}
+    - target: {fileID: 6858875198604981731, guid: 2012b9105fe2117408307f28f97bf073, type: 3}
+      propertyPath: m_SizeDelta.y
+      value: 150
+      objectReference: {fileID: 0}
+    - target: {fileID: 6858875198604981731, guid: 2012b9105fe2117408307f28f97bf073, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 0.8
+      objectReference: {fileID: 0}
+    - target: {fileID: 6858875198604981731, guid: 2012b9105fe2117408307f28f97bf073, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 0.8
+      objectReference: {fileID: 0}
+    - target: {fileID: 6858875198604981731, guid: 2012b9105fe2117408307f28f97bf073, type: 3}
+      propertyPath: m_LocalScale.z
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6858875198604981731, guid: 2012b9105fe2117408307f28f97bf073, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: 25
+      objectReference: {fileID: 0}
+    - target: {fileID: 6858875198604981731, guid: 2012b9105fe2117408307f28f97bf073, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: 25
+      objectReference: {fileID: 0}
     - target: {fileID: 7529760186138241543, guid: 2012b9105fe2117408307f28f97bf073, type: 3}
       propertyPath: m_Name
       value: HUDSystem
+      objectReference: {fileID: 0}
+    - target: {fileID: 7560906154766525384, guid: 2012b9105fe2117408307f28f97bf073, type: 3}
+      propertyPath: m_SortingOrder
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 8726153677665836733, guid: 2012b9105fe2117408307f28f97bf073, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 0.8
+      objectReference: {fileID: 0}
+    - target: {fileID: 8726153677665836733, guid: 2012b9105fe2117408307f28f97bf073, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 0.8
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
