@@ -24,6 +24,8 @@ public class PlanetInteraction : MonoBehaviour
     public GameObject previewSaturnRing; 
     private bool isPanelOpen = false;
     private PlanetData selectedPlanet;
+    [Header("Mission System")]
+    public MissionManager missionManager;
 
     void Start()
 {
@@ -119,6 +121,18 @@ public class PlanetInteraction : MonoBehaviour
         Cursor.visible = true;
     }
 
+     public void StartSelectedMission()
+{
+    if (selectedPlanet == null || missionManager == null)
+    {
+        return;
+    }
+
+    if (missionManager.StartMission(selectedPlanet.planetName))
+    {
+        ClosePanel();
+    }
+}
     public void ClosePanel()
     {
         isPanelOpen = false;
