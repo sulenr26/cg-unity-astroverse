@@ -7,12 +7,24 @@ public class PauseMenuController : MonoBehaviour
     public GameObject pausePanel;
     public GameObject settingsPanel;
 
+    public PlayerMovement playerMovement;
+    public MouseLook mouseLook;
+    public PlanetInteraction planetInteraction;
+
     private bool isPaused = false;
+
+    private bool movementWasEnabled;
+    private bool mouseLookWasEnabled;
+    private bool interactionWasEnabled;
+
+    private bool previousCursorVisible;
+    private CursorLockMode previousCursorLock;
 
     void Start()
     {
         pausePanel.SetActive(false);
         settingsPanel.SetActive(false);
+
         Time.timeScale = 1f;
     }
 
@@ -30,23 +42,61 @@ public class PauseMenuController : MonoBehaviour
 
     public void PauseGame()
     {
+        if (isPaused) return;
+
+        isPaused = true;
+
+        previousCursorVisible = Cursor.visible;
+        previousCursorLock = Cursor.lockState;
+
+        if (playerMovement != null)
+        {
+            movementWasEnabled = playerMovement.enabled;
+            playerMovement.enabled = false;
+        }
+
+        if (mouseLook != null)
+        {
+            mouseLookWasEnabled = mouseLook.enabled;
+            mouseLook.enabled = false;
+        }
+
+        if (planetInteraction != null)
+        {
+            interactionWasEnabled = planetInteraction.enabled;
+            planetInteraction.enabled = false;
+        }
+
         pausePanel.SetActive(true);
         settingsPanel.SetActive(false);
 
         Time.timeScale = 0f;
-        isPaused = true;
 
-        Cursor.visible = true;
         Cursor.lockState = CursorLockMode.None;
+        Cursor.visible = true;
     }
 
     public void ResumeGame()
     {
+        if (!isPaused) return;
+
         pausePanel.SetActive(false);
         settingsPanel.SetActive(false);
 
         Time.timeScale = 1f;
         isPaused = false;
+
+        if (playerMovement != null)
+            playerMovement.enabled = movementWasEnabled;
+
+        if (mouseLook != null)
+            mouseLook.enabled = mouseLookWasEnabled;
+
+        if (planetInteraction != null)
+            planetInteraction.enabled = interactionWasEnabled;
+
+        Cursor.lockState = previousCursorLock;
+        Cursor.visible = previousCursorVisible;
     }
 
     public void OpenSettings()
@@ -64,6 +114,7 @@ public class PauseMenuController : MonoBehaviour
     public void RestartGame()
     {
         Time.timeScale = 1f;
+
         SceneManager.LoadScene(
             SceneManager.GetActiveScene().name);
     }
@@ -71,6 +122,10 @@ public class PauseMenuController : MonoBehaviour
     public void GoToMainMenu()
     {
         Time.timeScale = 1f;
+
+        Cursor.lockState = CursorLockMode.None;
+        Cursor.visible = true;
+
         SceneManager.LoadScene("MainMenu");
     }
 
