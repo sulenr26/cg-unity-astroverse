@@ -1680,7 +1680,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ac79f89b632694f4f9d56aff5d6ffb45, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlanetInteraction
-  interactionDistance: 5
+  interactionDistance: 15
   interactionText: {fileID: 861062255}
   planetInfoPanel: {fileID: 1829306661}
   crosshair: {fileID: 1256515187}
