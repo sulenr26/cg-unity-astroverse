@@ -1,4 +1,5 @@
 using UnityEngine;
+using UnityEngine.SceneManagement;
 using System.Collections.Generic;
 
 public class MissionManager : MonoBehaviour
@@ -85,9 +86,16 @@ public class MissionManager : MonoBehaviour
             }
         }
 
-        if (missionsCompleted == 8)
+        if (missionsCompleted == 8 && energyCrystals == 8)
         {
             Debug.Log("All missions completed!");
+
+            Invoke(nameof(OpenVictoryScreen), 2f);
         }
+    }
+
+    private void OpenVictoryScreen()
+    {
+        SceneManager.LoadScene("VictoryScreen");
     }
 }
