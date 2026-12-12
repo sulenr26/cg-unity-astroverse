@@ -511,7 +511,7 @@ GameObject:
   - component: {fileID: 66301508}
   m_Layer: 0
   m_Name: Player
-  m_TagString: Untagged
+  m_TagString: Player
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -604,14 +604,14 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 66301502}
   serializedVersion: 2
-  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0, y: 1, z: 0}
+  m_LocalRotation: {x: 0, y: -0.7071068, z: 0, w: 0.7071068}
+  m_LocalPosition: {x: 18, y: 1, z: -6}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 330585546}
   m_Father: {fileID: 0}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: -90, z: 0}
 --- !u!143 &66301507
 CharacterController:
   m_ObjectHideFlags: 0
@@ -1708,7 +1708,7 @@ GameObject:
   - component: {fileID: 332797335}
   - component: {fileID: 332797340}
   m_Layer: 0
-  m_Name: MissionManager
+  m_Name: Mars_Planet
   m_TagString: Planet
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -2023,6 +2023,71 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!1001 &387662661
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 3052007059184713211, guid: d860c3e796fa9e845afb7c181e13ed82, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -4
+      objectReference: {fileID: 0}
+    - target: {fileID: 3052007059184713211, guid: d860c3e796fa9e845afb7c181e13ed82, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 1.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 3052007059184713211, guid: d860c3e796fa9e845afb7c181e13ed82, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 8
+      objectReference: {fileID: 0}
+    - target: {fileID: 3052007059184713211, guid: d860c3e796fa9e845afb7c181e13ed82, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.92387956
+      objectReference: {fileID: 0}
+    - target: {fileID: 3052007059184713211, guid: d860c3e796fa9e845afb7c181e13ed82, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3052007059184713211, guid: d860c3e796fa9e845afb7c181e13ed82, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3052007059184713211, guid: d860c3e796fa9e845afb7c181e13ed82, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0.38268343
+      objectReference: {fileID: 0}
+    - target: {fileID: 3052007059184713211, guid: d860c3e796fa9e845afb7c181e13ed82, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3052007059184713211, guid: d860c3e796fa9e845afb7c181e13ed82, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3052007059184713211, guid: d860c3e796fa9e845afb7c181e13ed82, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 45
+      objectReference: {fileID: 0}
+    - target: {fileID: 3492911057267933078, guid: d860c3e796fa9e845afb7c181e13ed82, type: 3}
+      propertyPath: planetName
+      value: SATURN
+      objectReference: {fileID: 0}
+    - target: {fileID: 3492911057267933078, guid: d860c3e796fa9e845afb7c181e13ed82, type: 3}
+      propertyPath: missionManager
+      value: 
+      objectReference: {fileID: 1176095946}
+    - target: {fileID: 7095725134228707747, guid: d860c3e796fa9e845afb7c181e13ed82, type: 3}
+      propertyPath: m_Name
+      value: Saturn_EnergyCrystal
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: d860c3e796fa9e845afb7c181e13ed82, type: 3}
 --- !u!1 &410087039
 GameObject:
   m_ObjectHideFlags: 0
@@ -2150,6 +2215,71 @@ MonoBehaviour:
   m_ShadowLayerMask: 1
   m_RenderingLayers: 1
   m_ShadowRenderingLayers: 1
+--- !u!1001 &441668366
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 3052007059184713211, guid: d860c3e796fa9e845afb7c181e13ed82, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -12
+      objectReference: {fileID: 0}
+    - target: {fileID: 3052007059184713211, guid: d860c3e796fa9e845afb7c181e13ed82, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 1.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 3052007059184713211, guid: d860c3e796fa9e845afb7c181e13ed82, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -9
+      objectReference: {fileID: 0}
+    - target: {fileID: 3052007059184713211, guid: d860c3e796fa9e845afb7c181e13ed82, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.92387956
+      objectReference: {fileID: 0}
+    - target: {fileID: 3052007059184713211, guid: d860c3e796fa9e845afb7c181e13ed82, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3052007059184713211, guid: d860c3e796fa9e845afb7c181e13ed82, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3052007059184713211, guid: d860c3e796fa9e845afb7c181e13ed82, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0.38268343
+      objectReference: {fileID: 0}
+    - target: {fileID: 3052007059184713211, guid: d860c3e796fa9e845afb7c181e13ed82, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3052007059184713211, guid: d860c3e796fa9e845afb7c181e13ed82, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3052007059184713211, guid: d860c3e796fa9e845afb7c181e13ed82, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 45
+      objectReference: {fileID: 0}
+    - target: {fileID: 3492911057267933078, guid: d860c3e796fa9e845afb7c181e13ed82, type: 3}
+      propertyPath: planetName
+      value: MERCURY
+      objectReference: {fileID: 0}
+    - target: {fileID: 3492911057267933078, guid: d860c3e796fa9e845afb7c181e13ed82, type: 3}
+      propertyPath: missionManager
+      value: 
+      objectReference: {fileID: 1176095946}
+    - target: {fileID: 7095725134228707747, guid: d860c3e796fa9e845afb7c181e13ed82, type: 3}
+      propertyPath: m_Name
+      value: Mercury_EnergyCrystal
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: d860c3e796fa9e845afb7c181e13ed82, type: 3}
 --- !u!1 &463954049
 GameObject:
   m_ObjectHideFlags: 0
@@ -2894,6 +3024,71 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!1001 &794451471
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 3052007059184713211, guid: d860c3e796fa9e845afb7c181e13ed82, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 4
+      objectReference: {fileID: 0}
+    - target: {fileID: 3052007059184713211, guid: d860c3e796fa9e845afb7c181e13ed82, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 1.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 3052007059184713211, guid: d860c3e796fa9e845afb7c181e13ed82, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 8
+      objectReference: {fileID: 0}
+    - target: {fileID: 3052007059184713211, guid: d860c3e796fa9e845afb7c181e13ed82, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.92387956
+      objectReference: {fileID: 0}
+    - target: {fileID: 3052007059184713211, guid: d860c3e796fa9e845afb7c181e13ed82, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3052007059184713211, guid: d860c3e796fa9e845afb7c181e13ed82, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3052007059184713211, guid: d860c3e796fa9e845afb7c181e13ed82, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0.38268343
+      objectReference: {fileID: 0}
+    - target: {fileID: 3052007059184713211, guid: d860c3e796fa9e845afb7c181e13ed82, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3052007059184713211, guid: d860c3e796fa9e845afb7c181e13ed82, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3052007059184713211, guid: d860c3e796fa9e845afb7c181e13ed82, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 45
+      objectReference: {fileID: 0}
+    - target: {fileID: 3492911057267933078, guid: d860c3e796fa9e845afb7c181e13ed82, type: 3}
+      propertyPath: planetName
+      value: URANUS
+      objectReference: {fileID: 0}
+    - target: {fileID: 3492911057267933078, guid: d860c3e796fa9e845afb7c181e13ed82, type: 3}
+      propertyPath: missionManager
+      value: 
+      objectReference: {fileID: 1176095946}
+    - target: {fileID: 7095725134228707747, guid: d860c3e796fa9e845afb7c181e13ed82, type: 3}
+      propertyPath: m_Name
+      value: Uranus_EnergyCrystal
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: d860c3e796fa9e845afb7c181e13ed82, type: 3}
 --- !u!1 &832575517
 GameObject:
   m_ObjectHideFlags: 0
@@ -5929,6 +6124,71 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!1001 &1535237788
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 3052007059184713211, guid: d860c3e796fa9e845afb7c181e13ed82, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 12
+      objectReference: {fileID: 0}
+    - target: {fileID: 3052007059184713211, guid: d860c3e796fa9e845afb7c181e13ed82, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 1.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 3052007059184713211, guid: d860c3e796fa9e845afb7c181e13ed82, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 8
+      objectReference: {fileID: 0}
+    - target: {fileID: 3052007059184713211, guid: d860c3e796fa9e845afb7c181e13ed82, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.92387956
+      objectReference: {fileID: 0}
+    - target: {fileID: 3052007059184713211, guid: d860c3e796fa9e845afb7c181e13ed82, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3052007059184713211, guid: d860c3e796fa9e845afb7c181e13ed82, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3052007059184713211, guid: d860c3e796fa9e845afb7c181e13ed82, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0.38268343
+      objectReference: {fileID: 0}
+    - target: {fileID: 3052007059184713211, guid: d860c3e796fa9e845afb7c181e13ed82, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3052007059184713211, guid: d860c3e796fa9e845afb7c181e13ed82, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3052007059184713211, guid: d860c3e796fa9e845afb7c181e13ed82, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 45
+      objectReference: {fileID: 0}
+    - target: {fileID: 3492911057267933078, guid: d860c3e796fa9e845afb7c181e13ed82, type: 3}
+      propertyPath: planetName
+      value: NEPTUNE
+      objectReference: {fileID: 0}
+    - target: {fileID: 3492911057267933078, guid: d860c3e796fa9e845afb7c181e13ed82, type: 3}
+      propertyPath: missionManager
+      value: 
+      objectReference: {fileID: 1176095946}
+    - target: {fileID: 7095725134228707747, guid: d860c3e796fa9e845afb7c181e13ed82, type: 3}
+      propertyPath: m_Name
+      value: Neptune_EnergyCrystal
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: d860c3e796fa9e845afb7c181e13ed82, type: 3}
 --- !u!1 &1555017397
 GameObject:
   m_ObjectHideFlags: 0
@@ -6156,6 +6416,71 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1001 &1616797807
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 3052007059184713211, guid: d860c3e796fa9e845afb7c181e13ed82, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 12
+      objectReference: {fileID: 0}
+    - target: {fileID: 3052007059184713211, guid: d860c3e796fa9e845afb7c181e13ed82, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 1.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 3052007059184713211, guid: d860c3e796fa9e845afb7c181e13ed82, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -9
+      objectReference: {fileID: 0}
+    - target: {fileID: 3052007059184713211, guid: d860c3e796fa9e845afb7c181e13ed82, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.92387956
+      objectReference: {fileID: 0}
+    - target: {fileID: 3052007059184713211, guid: d860c3e796fa9e845afb7c181e13ed82, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3052007059184713211, guid: d860c3e796fa9e845afb7c181e13ed82, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3052007059184713211, guid: d860c3e796fa9e845afb7c181e13ed82, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0.38268343
+      objectReference: {fileID: 0}
+    - target: {fileID: 3052007059184713211, guid: d860c3e796fa9e845afb7c181e13ed82, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3052007059184713211, guid: d860c3e796fa9e845afb7c181e13ed82, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3052007059184713211, guid: d860c3e796fa9e845afb7c181e13ed82, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 45
+      objectReference: {fileID: 0}
+    - target: {fileID: 3492911057267933078, guid: d860c3e796fa9e845afb7c181e13ed82, type: 3}
+      propertyPath: planetName
+      value: MARS
+      objectReference: {fileID: 0}
+    - target: {fileID: 3492911057267933078, guid: d860c3e796fa9e845afb7c181e13ed82, type: 3}
+      propertyPath: missionManager
+      value: 
+      objectReference: {fileID: 1176095946}
+    - target: {fileID: 7095725134228707747, guid: d860c3e796fa9e845afb7c181e13ed82, type: 3}
+      propertyPath: m_Name
+      value: Mars_EnergyCrystal
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: d860c3e796fa9e845afb7c181e13ed82, type: 3}
 --- !u!1 &1641488235
 GameObject:
   m_ObjectHideFlags: 0
@@ -6396,6 +6721,136 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1001 &1686999567
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 3052007059184713211, guid: d860c3e796fa9e845afb7c181e13ed82, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -4
+      objectReference: {fileID: 0}
+    - target: {fileID: 3052007059184713211, guid: d860c3e796fa9e845afb7c181e13ed82, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 1.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 3052007059184713211, guid: d860c3e796fa9e845afb7c181e13ed82, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -9
+      objectReference: {fileID: 0}
+    - target: {fileID: 3052007059184713211, guid: d860c3e796fa9e845afb7c181e13ed82, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.92387956
+      objectReference: {fileID: 0}
+    - target: {fileID: 3052007059184713211, guid: d860c3e796fa9e845afb7c181e13ed82, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3052007059184713211, guid: d860c3e796fa9e845afb7c181e13ed82, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3052007059184713211, guid: d860c3e796fa9e845afb7c181e13ed82, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0.38268343
+      objectReference: {fileID: 0}
+    - target: {fileID: 3052007059184713211, guid: d860c3e796fa9e845afb7c181e13ed82, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3052007059184713211, guid: d860c3e796fa9e845afb7c181e13ed82, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3052007059184713211, guid: d860c3e796fa9e845afb7c181e13ed82, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 45
+      objectReference: {fileID: 0}
+    - target: {fileID: 3492911057267933078, guid: d860c3e796fa9e845afb7c181e13ed82, type: 3}
+      propertyPath: planetName
+      value: VENUS
+      objectReference: {fileID: 0}
+    - target: {fileID: 3492911057267933078, guid: d860c3e796fa9e845afb7c181e13ed82, type: 3}
+      propertyPath: missionManager
+      value: 
+      objectReference: {fileID: 1176095946}
+    - target: {fileID: 7095725134228707747, guid: d860c3e796fa9e845afb7c181e13ed82, type: 3}
+      propertyPath: m_Name
+      value: Venus_EnergyCrystal
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: d860c3e796fa9e845afb7c181e13ed82, type: 3}
+--- !u!1001 &1758905076
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 3052007059184713211, guid: d860c3e796fa9e845afb7c181e13ed82, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -12
+      objectReference: {fileID: 0}
+    - target: {fileID: 3052007059184713211, guid: d860c3e796fa9e845afb7c181e13ed82, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 1.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 3052007059184713211, guid: d860c3e796fa9e845afb7c181e13ed82, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 8
+      objectReference: {fileID: 0}
+    - target: {fileID: 3052007059184713211, guid: d860c3e796fa9e845afb7c181e13ed82, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.92387956
+      objectReference: {fileID: 0}
+    - target: {fileID: 3052007059184713211, guid: d860c3e796fa9e845afb7c181e13ed82, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3052007059184713211, guid: d860c3e796fa9e845afb7c181e13ed82, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3052007059184713211, guid: d860c3e796fa9e845afb7c181e13ed82, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0.38268343
+      objectReference: {fileID: 0}
+    - target: {fileID: 3052007059184713211, guid: d860c3e796fa9e845afb7c181e13ed82, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3052007059184713211, guid: d860c3e796fa9e845afb7c181e13ed82, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3052007059184713211, guid: d860c3e796fa9e845afb7c181e13ed82, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 45
+      objectReference: {fileID: 0}
+    - target: {fileID: 3492911057267933078, guid: d860c3e796fa9e845afb7c181e13ed82, type: 3}
+      propertyPath: planetName
+      value: JUPITER
+      objectReference: {fileID: 0}
+    - target: {fileID: 3492911057267933078, guid: d860c3e796fa9e845afb7c181e13ed82, type: 3}
+      propertyPath: missionManager
+      value: 
+      objectReference: {fileID: 1176095946}
+    - target: {fileID: 7095725134228707747, guid: d860c3e796fa9e845afb7c181e13ed82, type: 3}
+      propertyPath: m_Name
+      value: Jupiter_EnergyCrystal
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: d860c3e796fa9e845afb7c181e13ed82, type: 3}
 --- !u!1 &1781505204
 GameObject:
   m_ObjectHideFlags: 0
@@ -7595,6 +8050,67 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1001 &5002308578526590518
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 3052007059184713211, guid: d860c3e796fa9e845afb7c181e13ed82, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 4
+      objectReference: {fileID: 0}
+    - target: {fileID: 3052007059184713211, guid: d860c3e796fa9e845afb7c181e13ed82, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 1.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 3052007059184713211, guid: d860c3e796fa9e845afb7c181e13ed82, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -9
+      objectReference: {fileID: 0}
+    - target: {fileID: 3052007059184713211, guid: d860c3e796fa9e845afb7c181e13ed82, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.92387956
+      objectReference: {fileID: 0}
+    - target: {fileID: 3052007059184713211, guid: d860c3e796fa9e845afb7c181e13ed82, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3052007059184713211, guid: d860c3e796fa9e845afb7c181e13ed82, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3052007059184713211, guid: d860c3e796fa9e845afb7c181e13ed82, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0.38268343
+      objectReference: {fileID: 0}
+    - target: {fileID: 3052007059184713211, guid: d860c3e796fa9e845afb7c181e13ed82, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3052007059184713211, guid: d860c3e796fa9e845afb7c181e13ed82, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3052007059184713211, guid: d860c3e796fa9e845afb7c181e13ed82, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 45
+      objectReference: {fileID: 0}
+    - target: {fileID: 3492911057267933078, guid: d860c3e796fa9e845afb7c181e13ed82, type: 3}
+      propertyPath: missionManager
+      value: 
+      objectReference: {fileID: 1176095946}
+    - target: {fileID: 7095725134228707747, guid: d860c3e796fa9e845afb7c181e13ed82, type: 3}
+      propertyPath: m_Name
+      value: Earth_EnergyCrystal
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: d860c3e796fa9e845afb7c181e13ed82, type: 3}
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
@@ -7602,6 +8118,14 @@ SceneRoots:
   - {fileID: 410087041}
   - {fileID: 832575519}
   - {fileID: 128758930}
+  - {fileID: 5002308578526590518}
+  - {fileID: 1616797807}
+  - {fileID: 441668366}
+  - {fileID: 1686999567}
+  - {fileID: 1758905076}
+  - {fileID: 387662661}
+  - {fileID: 794451471}
+  - {fileID: 1535237788}
   - {fileID: 66301506}
   - {fileID: 1781505208}
   - {fileID: 1141423950}

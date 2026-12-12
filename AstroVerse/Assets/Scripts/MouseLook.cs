@@ -19,6 +19,9 @@ public class MouseLook : MonoBehaviour
         if (Mouse.current == null)
             return;
 
+        if (Cursor.lockState != CursorLockMode.Locked)
+            return;
+
         Vector2 mouseDelta = Mouse.current.delta.ReadValue();
 
         float mouseX = mouseDelta.x * mouseSensitivity;
@@ -31,12 +34,5 @@ public class MouseLook : MonoBehaviour
             Quaternion.Euler(xRotation, 0f, 0f);
 
         playerBody.Rotate(Vector3.up * mouseX);
-
-        if (Keyboard.current != null &&
-            Keyboard.current.escapeKey.wasPressedThisFrame)
-        {
-            Cursor.lockState = CursorLockMode.None;
-            Cursor.visible = true;
-        }
     }
 }
