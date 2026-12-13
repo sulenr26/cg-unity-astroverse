@@ -153,6 +153,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlanetRotation
   rotationSpeed: 8
+  rotationAxis: {x: 0, y: 1, z: 0}
 --- !u!135 &2429172
 SphereCollider:
   m_ObjectHideFlags: 0
@@ -1151,6 +1152,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlanetRotation
   rotationSpeed: 10
+  rotationAxis: {x: 0, y: 1, z: 0}
 --- !u!135 &199907507
 SphereCollider:
   m_ObjectHideFlags: 0
@@ -1883,6 +1885,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlanetRotation
   rotationSpeed: 18
+  rotationAxis: {x: 0, y: 1, z: 0}
 --- !u!135 &332797336
 SphereCollider:
   m_ObjectHideFlags: 0
@@ -3877,6 +3880,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlanetRotation
   rotationSpeed: 15
+  rotationAxis: {x: 0, y: 1, z: 0}
 --- !u!114 &890735522
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -4114,6 +4118,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlanetRotation
   rotationSpeed: 8
+  rotationAxis: {x: 0, y: 1, z: 0}
 --- !u!135 &907753631
 SphereCollider:
   m_ObjectHideFlags: 0
@@ -4688,6 +4693,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlanetRotation
   rotationSpeed: 20
+  rotationAxis: {x: 0, y: 1, z: 0}
 --- !u!135 &969487403
 SphereCollider:
   m_ObjectHideFlags: 0
@@ -4775,7 +4781,7 @@ Transform:
   m_GameObject: {fileID: 969487401}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 4, y: 3, z: -12}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 3.2, y: 3.2, z: 3.2}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -5171,6 +5177,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlanetRotation
   rotationSpeed: 22
+  rotationAxis: {x: 0, y: 1, z: 0}
 --- !u!135 &1138900740
 SphereCollider:
   m_ObjectHideFlags: 0
@@ -7583,6 +7590,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlanetRotation
   rotationSpeed: 30
+  rotationAxis: {x: 0, y: 1, z: 0}
 --- !u!1 &1946141691
 GameObject:
   m_ObjectHideFlags: 0
@@ -7984,6 +7992,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlanetRotation
   rotationSpeed: 25
+  rotationAxis: {x: 0, y: 1, z: 0}
 --- !u!135 &2006475449
 SphereCollider:
   m_ObjectHideFlags: 0
@@ -8099,6 +8108,37 @@ MonoBehaviour:
   rotationPeriod: "\t9.93 hours"
   description: Jupiter is the fifth planet from the Sun and the largest planet in the Solar System. It is a gas giant composed mainly of hydrogen and helium. Its Great Red Spot is a giant storm that has lasted for centuries.
   planetMaterial: {fileID: 2100000, guid: 39f9f2f27d31436429e71e1e83811901, type: 2}
+--- !u!1 &2027769172
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2027769173}
+  m_Layer: 0
+  m_Name: Earth_System
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &2027769173
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2027769172}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 4, y: 3, z: -12}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &2098937762
 GameObject:
   m_ObjectHideFlags: 0
@@ -8318,3 +8358,4 @@ SceneRoots:
   - {fileID: 1883077080}
   - {fileID: 1801285240}
   - {fileID: 1176095945}
+  - {fileID: 2027769173}
