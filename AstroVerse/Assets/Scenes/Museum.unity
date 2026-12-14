@@ -798,6 +798,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: b2f9ba674ef33ea44a61b407cf128c76, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::HUDController
+--- !u!1 &128758932 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 6982875737801622902, guid: 2012b9105fe2117408307f28f97bf073, type: 3}
+  m_PrefabInstance: {fileID: 128758930}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &156676231
 GameObject:
   m_ObjectHideFlags: 0
@@ -7199,6 +7204,10 @@ PrefabInstance:
       propertyPath: m_AnchorMin.x
       value: 0.6
       objectReference: {fileID: 0}
+    - target: {fileID: 2815718876360035272, guid: cc6383545ec1cb94592f87984ca5ace8, type: 3}
+      propertyPath: hudCanvas
+      value: 
+      objectReference: {fileID: 128758932}
     - target: {fileID: 2815718876360035272, guid: cc6383545ec1cb94592f87984ca5ace8, type: 3}
       propertyPath: mouseLook
       value: 

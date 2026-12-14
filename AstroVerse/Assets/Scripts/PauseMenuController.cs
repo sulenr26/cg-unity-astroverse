@@ -6,6 +6,7 @@ public class PauseMenuController : MonoBehaviour
 {
     public GameObject pausePanel;
     public GameObject settingsPanel;
+    public GameObject hudCanvas;
 
     public PlayerMovement playerMovement;
     public MouseLook mouseLook;
@@ -16,6 +17,7 @@ public class PauseMenuController : MonoBehaviour
     private bool movementWasEnabled;
     private bool mouseLookWasEnabled;
     private bool interactionWasEnabled;
+    private bool hudWasActive;
 
     private bool previousCursorVisible;
     private CursorLockMode previousCursorLock;
@@ -67,6 +69,12 @@ public class PauseMenuController : MonoBehaviour
             planetInteraction.enabled = false;
         }
 
+        if (hudCanvas != null)
+        {
+            hudWasActive = hudCanvas.activeSelf;
+            hudCanvas.SetActive(false);
+        }
+
         pausePanel.SetActive(true);
         settingsPanel.SetActive(false);
 
@@ -85,6 +93,9 @@ public class PauseMenuController : MonoBehaviour
 
         Time.timeScale = 1f;
         isPaused = false;
+
+        if (hudCanvas != null)
+            hudCanvas.SetActive(hudWasActive);
 
         if (playerMovement != null)
             playerMovement.enabled = movementWasEnabled;
