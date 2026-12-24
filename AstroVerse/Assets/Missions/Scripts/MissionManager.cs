@@ -15,6 +15,13 @@ public class MissionManager : MonoBehaviour
     private HashSet<string> completedMissions =
         new HashSet<string>();
 
+    public bool IsPlanetCompleted(string planetName)
+    {
+        foreach (string name in completedMissions)
+            if (string.Equals(name.Trim(), planetName.Trim(), System.StringComparison.OrdinalIgnoreCase)) return true;
+        return false;
+    }
+
     public bool StartMission(string planetName)
     {
         if (string.IsNullOrWhiteSpace(planetName))
@@ -22,7 +29,7 @@ public class MissionManager : MonoBehaviour
             return false;
         }
 
-        if (completedMissions.Contains(planetName))
+        if (IsPlanetCompleted(planetName))
         {
             Debug.Log("Mission already completed!");
             return false;
