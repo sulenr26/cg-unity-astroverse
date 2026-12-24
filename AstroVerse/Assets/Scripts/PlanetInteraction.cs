@@ -21,79 +21,141 @@ public class PlanetInteraction : MonoBehaviour
 
     [Header("3D Planet Preview")]
     public MeshRenderer previewPlanetRenderer;
-    public GameObject previewSaturnRing; 
+    public GameObject previewSaturnRing;
+
     private bool isPanelOpen = false;
     private PlanetData selectedPlanet;
+
     [Header("Mission System")]
     public MissionManager missionManager;
 
-    void Start()
-{
-    interactionText.gameObject.SetActive(false);
-    planetInfoPanel.SetActive(false);
+    private AstronautCameraController cameraController;
 
-    if (previewSaturnRing != null)
+    void Start()
     {
-        previewSaturnRing.SetActive(false);
+        interactionText.gameObject.SetActive(false);
+        planetInfoPanel.SetActive(false);
+
+        if (previewSaturnRing != null)
+        {
+            previewSaturnRing.SetActive(false);
+        }
+
+        if (playerMovement != null)
+        {
+            cameraController =
+                playerMovement.GetComponent<AstronautCameraController>();
+        }
     }
-}
 
     void Update()
     {
-        if (isPanelOpen)
-        {
+        if (isPanelOpen || Time.timeScale == 0)
             return;
-        }
 
         selectedPlanet = null;
 
-        RaycastHit hit;
+        bool isThirdPerson =
+            cameraController != null &&
+            cameraController.IsThirdPerson;
 
-        if (Physics.Raycast(transform.position,
-            transform.forward, out hit, interactionDistance))
+        if (!isThirdPerson)
         {
-            if (hit.collider.CompareTag("Planet"))
+            RaycastHit hit;
+
+            if (Physics.Raycast(
+                transform.position,
+                transform.forward,
+                out hit,
+                interactionDistance))
             {
-                selectedPlanet =
-                    hit.collider.GetComponentInParent<PlanetData>();
-
-                if (selectedPlanet != null)
+                if (hit.collider.CompareTag("Planet"))
                 {
-                    interactionText.gameObject.SetActive(true);
-
-                    if (Keyboard.current != null &&
-                        Keyboard.current.eKey.wasPressedThisFrame)
-                    {
-                        OpenPanel();
-                    }
-
-                    return;
+                    selectedPlanet =
+                        hit.collider.GetComponentInParent<PlanetData>();
                 }
             }
         }
+        else
+        {
+            float rayDistance = interactionDistance +
+                Vector3.Distance(
+                    transform.position,
+                    playerMovement.transform.position);
 
-        interactionText.gameObject.SetActive(false);
+            RaycastHit[] hits = Physics.RaycastAll(
+                transform.position,
+                transform.forward,
+                rayDistance);
+
+            System.Array.Sort(hits,
+                (a, b) => a.distance.CompareTo(b.distance));
+
+            foreach (RaycastHit hit in hits)
+            {
+                if (hit.transform.IsChildOf(
+                    playerMovement.transform))
+                {
+                    continue;
+                }
+
+                if (!hit.collider.CompareTag("Planet"))
+                    break;
+
+                if (Vector3.Distance(
+                    playerMovement.transform.position,
+                    hit.point) > interactionDistance)
+                {
+                    break;
+                }
+
+                selectedPlanet =
+                    hit.collider.GetComponentInParent<PlanetData>();
+
+                break;
+            }
+        }
+
+        if (selectedPlanet != null)
+        {
+            interactionText.gameObject.SetActive(true);
+
+            if (Keyboard.current != null &&
+                Keyboard.current.eKey.wasPressedThisFrame)
+            {
+                OpenPanel();
+            }
+        }
+        else
+        {
+            interactionText.gameObject.SetActive(false);
+        }
     }
 
     public void OpenPanel()
     {
         if (selectedPlanet == null)
-        {
             return;
-        }
 
         planetNameText.text = selectedPlanet.planetName;
         planetTypeText.text = selectedPlanet.planetType;
 
         planetStatsText.text =
-            "Distance from Sun: " + selectedPlanet.distanceFromSun + "\n" +
-            "Diameter: " + selectedPlanet.diameter + "\n" +
-            "Temperature: " + selectedPlanet.temperature + "\n" +
-            "Gravity: " + selectedPlanet.gravity + "\n" +
-            "Orbital Period: " + selectedPlanet.orbitalPeriod + "\n" +
-            "Rotation Period: " + selectedPlanet.rotationPeriod;
+            "Distance from Sun: " +
+            selectedPlanet.distanceFromSun + "\n" +
+            "Diameter: " +
+            selectedPlanet.diameter + "\n" +
+            "Temperature: " +
+            selectedPlanet.temperature + "\n" +
+            "Gravity: " +
+            selectedPlanet.gravity + "\n" +
+            "Orbital Period: " +
+            selectedPlanet.orbitalPeriod + "\n" +
+            "Rotation Period: " +
+            selectedPlanet.rotationPeriod;
 
-                planetDescriptionText.text = selectedPlanet.description;
+        planetDescriptionText.text =
+            selectedPlanet.description;
 
         if (selectedPlanet.planetMaterial != null)
         {
@@ -104,8 +166,7 @@ public class PlanetInteraction : MonoBehaviour
         if (previewSaturnRing != null)
         {
             previewSaturnRing.SetActive(
-                selectedPlanet.planetName == "SATURN"
-            );
+                selectedPlanet.planetName == "SATURN");
         }
 
         isPanelOpen = true;
@@ -121,23 +182,26 @@ public class PlanetInteraction : MonoBehaviour
         Cursor.visible = true;
     }
 
-     public void StartSelectedMission()
-{
-    if (selectedPlanet == null || missionManager == null)
+    public void StartSelectedMission()
     {
-        return;
+        if (selectedPlanet == null || missionManager == null)
+            return;
+
+        if (missionManager.StartMission(
+            selectedPlanet.planetName))
+        {
+            ClosePanel();
+        }
     }
 
-    if (missionManager.StartMission(selectedPlanet.planetName))
-    {
-        ClosePanel();
-    }
-}
     public void ClosePanel()
     {
         isPanelOpen = false;
 
-       planetInfoPanel.GetComponent<PlanetPanelAnimation>().HidePanel();
+        planetInfoPanel
+            .GetComponent<PlanetPanelAnimation>()
+            .HidePanel();
+
         crosshair.SetActive(true);
 
         playerMovement.enabled = true;
