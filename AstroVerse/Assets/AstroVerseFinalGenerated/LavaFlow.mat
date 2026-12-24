@@ -25,10 +25,11 @@ Material:
   m_Parent: {fileID: 0}
   m_ModifiedSerializedProperties: 0
   m_ValidKeywords:
+  - _EMISSION
   - _METALLICSPECGLOSSMAP
   - _NORMALMAP
   m_InvalidKeywords: []
-  m_LightmapFlags: 4
+  m_LightmapFlags: 2
   m_EnableInstancingVariants: 0
   m_DoubleSidedGI: 0
   m_CustomRenderQueue: -1
@@ -133,9 +134,9 @@ Material:
     - _XRMotionVectorsPass: 1
     - _ZWrite: 1
     m_Colors:
-    - _BaseColor: {r: 1, g: 0.16, b: 0.015, a: 1}
-    - _Color: {r: 1, g: 0.15999997, b: 0.015, a: 1}
-    - _EmissionColor: {r: 2.5, g: 0.39999998, b: 0.037499998, a: 2.5}
+    - _BaseColor: {r: 1, g: 0.20784314, b: 0, a: 1}
+    - _Color: {r: 1, g: 0.2078431, b: 0, a: 1}
+    - _EmissionColor: {r: 0.37450984, g: 0.059921574, b: 0.0056176474, a: 2.5}
     - _SpecColor: {r: 0.19999996, g: 0.19999996, b: 0.19999996, a: 1}
   m_BuildTextureStacks: []
   m_AllowLocking: 1
