@@ -25,6 +25,10 @@ public class VictoryScreenController : MonoBehaviour
 
     public void QuitGame()
     {
-        Application.Quit();
+        #if UNITY_WEBGL
+            GoToMainMenu();
+        #else
+            Application.Quit();
+        #endif
     }
 }
