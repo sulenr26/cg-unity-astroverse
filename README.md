@@ -251,3 +251,7 @@ Platforms: Windows and WebGL
 ## Animated Gameplay Preview
 
 ![AstroVerse Gameplay](Screenshots/AstroVerse_Gameplay.gif)
+
+## Final Demonstration Video
+
+[Watch AstroVerse Final Gameplay Demo on Google Drive](https://drive.google.com/file/d/1Rt6VUPZCQhKEIRVzQgWts9iMy1JzAnBu/view?usp=sharing)
