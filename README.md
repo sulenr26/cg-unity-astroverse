@@ -228,7 +228,17 @@ Third-party textures, audio and other external assets remain subject to their re
 
 ## Screenshots and Gameplay Demo
 
-Gameplay screenshots, an animated gameplay preview and the final demonstration video will be added to this section.
+### Main Menu
+![Main Menu](Screenshots/Screenshot1.png)
+
+### Gameplay and Exploration
+![Gameplay](Screenshots/Screenshot2.png)
+
+### Planet Information Panel
+![Planet Information](Screenshots/Screenshot4.png)
+
+### Mission Complete
+![Victory Screen](Screenshots/Screenshot3.png)
 
 ## Final Release
 
