@@ -247,3 +247,7 @@ Version: v1.0
 Release date: December 25, 2026
 
 Platforms: Windows and WebGL
+
+## Animated Gameplay Preview
+
+![AstroVerse Gameplay](Screenshots/AstroVerse_Gameplay.gif)
